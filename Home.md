@@ -11,3 +11,10 @@ run your bridge containers in Docker or Kubernetes with the correct connection s
 log viewer for bridge container logs in docker, kubernetes. It will also monitor the status and configuration of your
 running bridge agents and can send you an alert if one of your agents becomes disconnected.
 BridgeCTL can be installed on Linux, Windows or Mac.
+
+
+Ready to jump right in to [Installation](Installation) and [Usage](Usage)?
+
+
+### Official Documentation for Tableau Bridge 
+See [official Tableau documentation](https://help.tableau.com/current/online/en-us/to_bridge_linux_install.htm) for creating bridge containers on Linux

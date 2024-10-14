@@ -4,8 +4,7 @@
 
 
 ## Installation on RHEL9
-BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on 
-RHEL9 and latest [Ubuntu LTS](Installation_Ubuntu)
+BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on [RHEL9](Installation_RHEL) and latest [Ubuntu LTS](Installation_Ubuntu) 
 
 
 ## Prerequisites 

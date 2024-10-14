@@ -18,6 +18,7 @@ RHEL9 and latest Ubuntu LTS (currently 22.04).
 
 [Podman](https://docs.podman.io/en/latest/) as a drop-in alternative to Docker available in Ubuntu and RHEL repositories. Podman installation is easier and packages are maintained by Redhat and Ubuntu maintainers. Podman is also fully compatible with Docker and all docker commands are available. However, you can also use Docker if you prefer it, skip to the next section.
 
+
 ### Podman on RHEL9
 
 ```bash

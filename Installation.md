@@ -10,7 +10,7 @@ This section will guide you through the installation process.
 - BridgeCTL works on Windows, Linux or Mac
 
 ## Installation Steps
-> **Note:** Python 3.10 or greater is required. Please use the appropriate python command on your machine to run the setup script, for example instead of "python" you may need to use "python3" or "python3.11".
+> **Note:** Python 3.10 or greater is required. Please use the appropriate python command on your machine to run the setup script, for example instead of **"python"** you may need to use **"python3"** or **"python3.11"**.
 The BridgeCTL setup script will create a folder "bridgectl" in the current directory and a python virtual environment named "tabenv". It will then create a shortcut function `bridgectl` so that you can conveniently use that global command from the terminal.
 
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:

@@ -5,7 +5,7 @@
 
 ## Installation on RHEL9 and Ubuntu 22.04
 BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on 
-RHEL9 and latest Ubuntu LTS (currently 22.04).
+[RHEL9](Installation_RHEL) and latest Ubuntu LTS (currently 22.04).
 
 
 ## Prerequisites 
@@ -16,25 +16,13 @@ RHEL9 and latest Ubuntu LTS (currently 22.04).
 
 ## Install Podman
 
-[Podman](https://docs.podman.io/en/latest/) as a drop-in alternative to Docker available in Ubuntu and RHEL repositories. Podman installation is easier and packages are maintained by Redhat and Ubuntu maintainers. Podman is also fully compatible with Docker and all docker commands are available. However, you can also use Docker if you prefer it, skip to the next section.
-
-
-### Podman on RHEL9
-
-```bash
-sudo dnf -y install podman-docker
-``` 
-
-
-### Podman on Ubuntu 22.04
+[Podman](https://docs.podman.io/en/latest/) as a drop-in alternative to Docker available in Ubuntu repositories. Podman installation is easier and packages are maintained by Ubuntu maintainers. Podman is also fully compatible with Docker and all docker commands are available. However, you can also use Docker if you prefer it, skip to the next section.
 
 ```bash
 sudo apt -y update
 sudo apt -y install podman-docker
 ```
 
-
-### Podman without root
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
 
 ```bash
@@ -42,11 +30,9 @@ sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
 ``` 
 
 
-### (Alternatively) Docker on Ubuntu or RHEL9
-Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu) or [RHEL](https://docs.docker.com/engine/install/rhel).
+### (Alternatively) Install Docker
+Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu).
 
-
-### (Alternatively) Docker without root
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group
 
 ```bash
@@ -55,20 +41,9 @@ newgrp docker
 ```
 
 
-## Install Python3.10 or newer
+## Install Python3.10 ond venv
 
-### Python dependencies on RHEL9
-RHEL9 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in repository.
-```bash
-sudo dnf -y install python3.11
-```
-
-In RHEL, the python3-venv is bundled in the python3.11 package. No need to install it separately.
-> **Note:** Keep in mind that Python 3.9.x is still installed and will be used as alias for python3 command. We need to execute python3.11 explicitly (or change the alias).
-
-
-### Python dependencies on Ubuntu 22.04
-Ubuntu 22.04 comes with Python 3.10 instlled. However, python3-venv is not not bundled with it as in RHEL.
+Ubuntu 22.04 comes with Python 3.10 pre-installed. However, Ubuntu does not bundle venv with Python3.10 anymore. You need to install it:
 ```bash
 sudo apt update
 sudo apt -y install python3-venv
@@ -82,17 +57,6 @@ BridgeCTL is easy to install. Just download and run the bridgectl_setup.py scrip
 ### Download BridgeCTL:
 ```bash
 curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
-```
-
-
-### Install BridgeCTL:
-On RHEL9 use the explicit version of python (python3.11 in this case)
-```bash
-python3.11 bridgectl_setup.py
-```
-
-On Ubuntu 22.04 we can use python3 command as it points to python3.10
-```bash
 python3 bridgectl_setup.py
 ```
 

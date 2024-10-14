@@ -20,5 +20,5 @@ curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_s
 python bridgectl_setup.py
 ```
 
-For more detailed installation on Ubuntu and RHEL Linux, follow [Installation on Linux](Installation_Linux)
+For more detailed installation on Ubuntu and RHEL Linux, follow [Installation on RHEL9](Installation_RHEL) or [Installation on Ubuntu](Installation_Ubuntu) 
 

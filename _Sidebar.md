@@ -1,7 +1,8 @@
 ## Table of Contents
 1. [Introduction](Home)
 2. [Installation](Installation)
-   - [Installation on RHEL/Ubuntu Linux](Installation_Linux)
+   - [Installation on RHEL9 Linux](Installation_RHEL)
+   - [Installation on Ubuntu Linux](Installation_Ubuntu)
    - [Installation on Windows](Installation_Windows)
    - [Installation on MacOS](Installation_Macos)
 3. [Usage](Usage)

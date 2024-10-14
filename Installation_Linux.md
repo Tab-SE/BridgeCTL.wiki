@@ -4,12 +4,13 @@
 
 
 ## Installation on RHEL9 and Ubuntu 22.04
-RHEL9 insructions should work on RHEL8 and AmazonLinux, and Ubuntu 22.04 instructions should work on other Ubuntu versions and Debian derivates. However, we only tested RHEL9 and Ubuntu 22.04.
+BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on 
+RHEL9 and latest Ubuntu LTS (currently 22.04).
 
 
 ## Prerequisites 
 - Python >= 3.10
-- Python3-venv 
+- Python3-venv
 - Podman or Docker
 
 
@@ -30,8 +31,23 @@ sudo apt -y update
 sudo apt -y install podman-docker
 ```
 
+### Podman without root
+> Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
+
+```bash
+sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
+``` 
+
 ### (Alternatively) Docker on Ubuntu or RHEL9
 Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu) or [RHEL](https://docs.docker.com/engine/install/rhel).
+
+### (Alternatively) Docker without root
+> Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group
+
+```bash
+sudo usermod -a -G docker $USER
+newgrp docker
+```
 
 
 ## Install Python3.10 or newer
@@ -45,7 +61,6 @@ sudo dnf -y install python3.11
 In RHEL, the python3-venv is bundled in the python3.11 package. No need to install it separately.
 > **Note:** Keep in mind that Python 3.9.x is still installed and will be used as alias for python3 command. We need to execute python3.11 explicitly (or change the alias).
 
-
 ### Python dependencies on Ubuntu 22.04
 Ubuntu 22.04 comes with Python 3.10 instlled. However, python3-venv is not not bundled with it as in RHEL.
 ```bash
@@ -56,25 +71,10 @@ sudo apt -y install python3-venv
 ## Install BridgeCTL
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
 
-> Running BridgeCTL as root is not the best idea, but in order for current user to access Podman/Docker we need to allow current user run without root privileges. 
-
-If you using **Podman** use following command:
-> More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
-```bash
-sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
-``` 
-
-If you using **Docker** add user to docker group:
-```bash
-sudo usermod -a -G docker $USER
-newgrp docker
-```
-
 ### Download BridgeCTL:
 ```bash
 curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
 ```
-
 
 ### Install BridgeCTL:
 On RHEL9 use the explicit version of python (python3.11 in this case)

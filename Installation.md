@@ -6,7 +6,7 @@ This section will guide you through the installation process.
 
 ## Prerequisites
 - Python >= 3.10
-- Docker (or Docker Desktop)
+- Docker or Podman (or Docker Desktop)
 - BridgeCTL works on Windows, Linux or Mac
 
 ## Installation Steps

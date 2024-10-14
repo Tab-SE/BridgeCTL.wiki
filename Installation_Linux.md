@@ -21,7 +21,7 @@ In RHEL9 you have option to use **[Podman](https://docs.podman.io/en/latest/)** 
 You can install Podman with Docker compatibility packages
 
 ```bash
-sudo dnf -y install podman-docker podman
+sudo dnf -y install podman-docker
 ``` 
 
 You should not run BridgeCTL as root, but in order for current user to access Podman/Docker we need to allow current user run without root. More info in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md).

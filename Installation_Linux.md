@@ -13,9 +13,31 @@ RHEL9 insructions should work on RHEL8 and AmazonLinux, and Ubuntu 22.04 instruc
 - Docker
 
 
-## Install Docker
-Follow official Docker Instructions for [RHEL](https://docs.docker.com/engine/install/rhel) or [Ubuntu](https://docs.docker.com/engine/install/ubuntu)
+## Install Docker or Podman
 
+### RHEL9
+In RHEL9 you have option to use **[Podman](https://docs.podman.io/en/latest/)** as an drop-in alternative to Docker. Podman installation is easier and packages are maintained by Redhat. Podman is also fully compatible with Docker and all docker commands are available. However, you can also use Docker if you prefer it, skip to the next section.
+
+You can install Podman with Docker compatibility packages
+
+```bash
+sudo dnf -y install podman-docker podman
+``` 
+
+You should not run BridgeCTL as root, but in order for current user to access Podman/Docker we need to allow current user run without root. More info in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md).
+
+```
+sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
+``` 
+
+### Ubuntu or RHEL9 with Docker
+Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu) or [RHEL](https://docs.docker.com/engine/install/rhel).
+
+You should not run BridgeCTL as root, but in order for current user to access Docker socket we need to add user to docker group.
+```bash
+sudo usermod -a -G docker $USER
+newgrp docker
+```
 
 ## Install Python3.10 or newer
 
@@ -25,7 +47,6 @@ RHEL9 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in re
 ```bash
 sudo dnf -y install python3.11
 ```
-
 
 In RHEL, the python3-venv is bundled in the python3.11 package. No need to install it separately.
 > **Note:** Keep in mind that Python 3.9.x is still installed and will be used as alias for python3 command. We need to execute python3.11 explicitly (or change the alias).
@@ -40,13 +61,6 @@ sudo apt -y install python3-venv
 
 ## Install BridgeCTL
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
-
-
-You should not run BridgeCTL as root, but in order for current user to access Docker socket we need to add user to docker group.
-```bash
-sudo usermod -a -G docker $USER
-newgrp docker
-```
 
 
 ### Download BridgeCTL:

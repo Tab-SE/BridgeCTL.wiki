@@ -2,7 +2,10 @@
 [![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
 # Installation
 
-This section will guide you through the installation process.
+This section will guide you through the installation process. Instructions bellow are bare minimum to run the BridgeCTL on Windows, MacOS and Linux. For more detailed installation on Ubuntu and RHEL Linux, follow:
+- Installation on [RHEL9](Installation_RHEL) or [Ubuntu](Installation_Ubuntu) Linux
+- Installation on [Windows](Installation_Windows)
+- Installation on [MacOS](Installation_Macos)
 
 ## Prerequisites
 - Python >= 3.10
@@ -20,5 +23,4 @@ curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_s
 python bridgectl_setup.py
 ```
 
-For more detailed installation on Ubuntu and RHEL Linux, follow [Installation on RHEL9](Installation_RHEL) or [Installation on Ubuntu](Installation_Ubuntu) 
 

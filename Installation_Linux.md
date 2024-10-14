@@ -30,7 +30,7 @@ sudo apt -y update
 sudo apt -y install podman-docker
 ```
 
-### Ubuntu or RHEL9 with Docker
+### (Alternatively) Docker on Ubuntu or RHEL9
 Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu) or [RHEL](https://docs.docker.com/engine/install/rhel).
 
 

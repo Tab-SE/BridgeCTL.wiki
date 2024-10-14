@@ -25,12 +25,14 @@ RHEL9 and latest Ubuntu LTS (currently 22.04).
 sudo dnf -y install podman-docker
 ``` 
 
+
 ### Podman on Ubuntu 22.04
 
 ```bash
 sudo apt -y update
 sudo apt -y install podman-docker
 ```
+
 
 ### Podman without root
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
@@ -39,8 +41,10 @@ sudo apt -y install podman-docker
 sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
 ``` 
 
+
 ### (Alternatively) Docker on Ubuntu or RHEL9
 Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu) or [RHEL](https://docs.docker.com/engine/install/rhel).
+
 
 ### (Alternatively) Docker without root
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group
@@ -62,6 +66,7 @@ sudo dnf -y install python3.11
 In RHEL, the python3-venv is bundled in the python3.11 package. No need to install it separately.
 > **Note:** Keep in mind that Python 3.9.x is still installed and will be used as alias for python3 command. We need to execute python3.11 explicitly (or change the alias).
 
+
 ### Python dependencies on Ubuntu 22.04
 Ubuntu 22.04 comes with Python 3.10 instlled. However, python3-venv is not not bundled with it as in RHEL.
 ```bash
@@ -69,13 +74,16 @@ sudo apt update
 sudo apt -y install python3-venv
 ```
 
+
 ## Install BridgeCTL
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
+
 
 ### Download BridgeCTL:
 ```bash
 curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
 ```
+
 
 ### Install BridgeCTL:
 On RHEL9 use the explicit version of python (python3.11 in this case)
@@ -83,12 +91,10 @@ On RHEL9 use the explicit version of python (python3.11 in this case)
 python3.11 bridgectl_setup.py
 ```
 
-
 On Ubuntu 22.04 we can use python3 command as it points to python3.10
 ```bash
 python3 bridgectl_setup.py
 ```
-
 
 If installation is successful you should see menu bellow, you can head to the [Usage](Usage) section for more detail:
 ```

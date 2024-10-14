@@ -9,7 +9,7 @@
 - Update to ESRI and MS Sql driver install scripts.
 
 ### Version 2.2.77 (Sept 5, 2024)
-- Ability to add custom DNS mappings to the /etc/hosts file. Read more in [feature details](Features#).
+- Ability to add custom DNS mappings to the /etc/hosts file. Read more in [feature details](Features#custom-dns-mappings-released-on-sept-5-2024).
 - (coming soon) support for UNC filemappings for File-based data sources.
 
 ### Version 2.2.62 (August 22, 2024)

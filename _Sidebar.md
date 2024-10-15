@@ -2,7 +2,7 @@
 1. [Introduction](Home)
 2. [Installation](Installation)
    - [Installation on RHEL9 Linux](Installation_RHEL)
-   - [Installation on AnazonLinux2023 Linux](Installation_AmazonLinux)
+   - [Installation on AnazonLinux2023](Installation_AmazonLinux)
    - [Installation on Ubuntu Linux](Installation_Ubuntu)
    - [Installation on Windows](Installation_Windows)
    - [Installation on MacOS](Installation_Macos)

@@ -10,27 +10,11 @@ BridgeCTL should technically work on any Linux distro with Python3.10 or newer a
 ## Prerequisites 
 - Python >= 3.10
 - Python3-venv
-- Podman or Docker
+- Docker
 
 
-## Install Podman
-
-[Podman](https://docs.podman.io/en/latest/) as a drop-in alternative to Docker available in Ubuntu repositories. Podman installation is easier and packages are maintained by Ubuntu maintainers. Podman is also fully compatible with Docker and all docker commands are available. However, you can also use Docker if you prefer it, skip to the next section.
-
-```bash
-sudo apt -y update
-sudo apt -y install podman-docker
-```
-
-> Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
-
-```bash
-sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
-``` 
-
-
-## (Alternatively) Install Docker
-Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu).
+## Install Docker
+Follow official Docker documentation for installation on [Ubuntu](https://docs.docker.com/engine/install/ubuntu).
 
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group
 
@@ -38,7 +22,6 @@ Follow official Docker Instructions for [Ubuntu](https://docs.docker.com/engine/
 sudo usermod -a -G docker $USER
 newgrp docker
 ```
-
 
 ## Install Python3.10 ond venv
 

@@ -29,7 +29,7 @@ sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
 
 
 ## (Alternatively) Install Docker
-Follow official Docker Instructions for [RHEL](https://docs.docker.com/engine/install/rhel).
+Follow official Docker documentation for installation on [RHEL](https://docs.docker.com/engine/install/rhel).
 
 
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group

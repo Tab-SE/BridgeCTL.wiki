@@ -1,9 +1,9 @@
 [![Community Supported](https://img.shields.io/badge/Support%20Level-Community%20Supported-457387.svg)](https://www.tableau.com/support-levels-it-and-developer-tools)
 [![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
-# Installation on AmazonLinux  
+# Installation on Amazon Linux 2023 (AL2023)
 
 
-## Installation on AmazonLinux2023
+## Installation on AL2023
 BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on [RHEL9](Installation_RHEL), [AmazonLinux2023](Installation_AmazonLinux) and latest [Ubuntu LTS](Installation_Ubuntu)
 
 
@@ -13,7 +13,7 @@ BridgeCTL should technically work on any Linux distro with Python3.10 or newer a
 
 
 ## Install Docker
-AmazonLinux provides easy way to install docker
+AL2023 provides Docker from their own repository. If instructions bellow doesn't works, check the official [AWS documentation](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html#install-docker-instructions)
 
 ```bash
 sudo yum -y install docker
@@ -29,7 +29,7 @@ newgrp docker
 ```
 
 ## Install Python3.10 or newer
-AmazonLinux2023 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in repository.
+AL2023 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in repository.
 ```bash
 sudo yum -y install python3.11
 ```

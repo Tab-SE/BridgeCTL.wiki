@@ -42,7 +42,7 @@ newgrp docker
 
 ## Install Python3.10 or newer
 
-RHEL9 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in repository.
+RHEL9 comes with Python 3.9.x preinstalled, but Python 3.11.x is available to be installed from the repository.
 ```bash
 sudo dnf -y install python3.11
 ```

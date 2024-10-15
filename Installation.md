@@ -9,7 +9,7 @@ This section will guide you through the installation process. Instructions bello
 
 ## Prerequisites
 - Python >= 3.10
-- Docker or Podman (or Docker Desktop)
+- Docker (or Podman on RHEL9)
 - BridgeCTL works on Windows, Linux or Mac
 
 ## Installation Steps

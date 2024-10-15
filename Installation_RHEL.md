@@ -4,7 +4,7 @@
 
 
 ## Installation on RHEL9
-BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on [RHEL9](Installation_RHEL) and latest [Ubuntu LTS](Installation_Ubuntu) 
+BridgeCTL should technically work on any Linux distro with Python3.10 or newer and Docker or Podman installed. However, we only test on [RHEL9](Installation_RHEL), [AmazonLinux2023](Installation_AmazonLinux) and latest [Ubuntu LTS](Installation_Ubuntu) 
 
 
 ## Prerequisites 
@@ -53,13 +53,10 @@ sudo dnf -y install python3.11
 ## Install BridgeCTL
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
 
-
-### Download BridgeCTL:
 ```bash
 curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
 python3.11 bridgectl_setup.py
 ```
-
 
 If installation is successful you should see menu bellow, you can head to the [Usage](Usage) section for more detail:
 ```

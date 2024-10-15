@@ -3,7 +3,7 @@
 # Installation
 
 This section will guide you through the installation process. Instructions bellow are bare minimum to run the BridgeCTL on Windows, MacOS and Linux. For more detailed installation on Ubuntu and RHEL Linux, follow:
-- Installation on [RHEL9](Installation_RHEL) or [Ubuntu](Installation_Ubuntu) Linux
+- Installation on [RHEL9](Installation_RHEL), [AnazonLinux2023 Linux](Installation_AmazonLinux) or [Ubuntu](Installation_Ubuntu) Linux
 - Installation on [Windows](Installation_Windows)
 - Installation on [MacOS](Installation_Macos)
 

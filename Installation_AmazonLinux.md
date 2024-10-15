@@ -29,7 +29,7 @@ newgrp docker
 ```
 
 ## Install Python3.10 or newer
-AL2023 comes with Python 3.9.x preinstalled, but Python 3.11.x is available in repository.
+AL2023 comes with Python 3.9.x preinstalled, but Python 3.11.x is available to be installed from the repository.
 ```bash
 sudo yum -y install python3.11
 ```

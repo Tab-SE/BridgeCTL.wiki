@@ -28,7 +28,7 @@ sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
 ``` 
 
 
-### (Alternatively) Install Docker
+## (Alternatively) Install Docker
 Follow official Docker Instructions for [RHEL](https://docs.docker.com/engine/install/rhel).
 
 

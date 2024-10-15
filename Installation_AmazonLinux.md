@@ -12,7 +12,7 @@ BridgeCTL should technically work on any Linux distro with Python3.10 or newer a
 - Docker
 
 
-### Install Docker
+## Install Docker
 AmazonLinux provides easy way to install docker
 
 ```bash

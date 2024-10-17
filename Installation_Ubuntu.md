@@ -10,10 +10,38 @@ BridgeCTL should technically work on any Linux distro with Python3.10 or newer a
 ## Prerequisites 
 - Python >= 3.10
 - Python3-venv
-- Docker
+- Podman or Docker
+
+## Install Podman
+
+[Podman](https://docs.podman.io/en/latest/) as a drop-in alternative to Docker available in Ubuntu repositories. Podman installation is easier and packages are maintained by Ubuntu maintainers. Podman is also fully compatible with Docker and all docker commands are available. However, if you prefer Docker, or already have it installed, skip to the next section.
 
 
-## Install Docker
+```bash
+sudo dnf -y install podman-docker
+```
+
+> Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
+
+```bash
+sudo usermod --add-subuids 100000-65536 --add-subgids 100000-65536 $USER
+```
+
+Also, ensure that podman socket enabled and running  user and is exported as DOCKER_HOST
+```bash
+systemctl --user enable podman.socket
+systemctl --user start podman.socket
+systemctl --user status podman.socket
+export DOCKER_HOST=unix:///run/user/$UID/podman/podman.sock
+```
+
+and finally add the export of DOCKER_HOST into users .bashrc (or any relevant rc file for your shel)
+```bash
+echo 'export DOCKER_HOST=unix:///run/user/$UID/podman/podman.sock' >> .bashrc
+```
+
+
+## (Alternative) Install Docker
 Follow official Docker documentation for installation on [Ubuntu](https://docs.docker.com/engine/install/ubuntu).
 
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Docker containers without root privileges, by adding user to the docker group

@@ -24,7 +24,7 @@ sudo dnf -y install podman-docker
 > Running BridgeCTL as root is not the best idea. We need to allow current user to run Podman containers without root privileges. More details in [Podman github tutorials](https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md)
 
 ```bash
-sudo usermod --add-subuids 100000-65536 --add-subgids 100000-65536 $USER
+sudo usermod --add-subuids 100000-165536 --add-subgids 100000-165536 $USER
 ``` 
 
 Also, ensure that podman socket enabled and running  user and is exported as DOCKER_HOST

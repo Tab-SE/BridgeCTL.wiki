@@ -1,5 +1,6 @@
 [![Community Supported](https://img.shields.io/badge/Support%20Level-Community%20Supported-457387.svg)](https://www.tableau.com/support-levels-it-and-developer-tools)
-[![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
+[![GitHub](https://img.shields.io/badge/license-AP2-brightgreen.svg)](../blob/main/LICENSE.txt)
+
 # Welcome to the Tableau BridgeCTL Wiki
 
 BridgeCTL is a local command-line utility for Tableau Bridge that addresses many of the pain points faced by Bridge administrators.
@@ -12,8 +13,8 @@ log viewer for bridge container logs in docker, Kubernetes. It will also monitor
 running bridge agents and can send you an alert if one of your agents becomes disconnected.
 BridgeCTL can be installed on Linux, Windows or Mac.
 
-### Terms of Use
-This repo contains utilities and source code example files for creating and running Tableau bridge Linux containers. These scripts may be useful but are unsupported. Please get help from other users on the Tableau Community Forums.
+### Supportability & Help
+BridgeCTL is provided as Community-Supported as defined [here](https://www.tableau.com/support/itsupport). BridgeCTL has a great deal of helpful documentaion in this wiki. There are also knowledgeable people in the Tableau Community Forums. In addition, questions can be posted in the Tableau #DataDev Slack workspace in the [#help-bridge](https://tableau-datadev.slack.com/archives/C07TTGRTLP9) channel.
 
 ### Ready to start with BridgeCTL?
 Head to [Installation](Installation) and [Usage](Usage).

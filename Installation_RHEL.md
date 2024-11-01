@@ -67,9 +67,20 @@ sudo dnf -y install python3.11
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
 
 ```bash
-curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
+curl -OL https://github.com/tableau/bridgectl/releases/download/setup/bridgectl_setup.py
 python3.11 bridgectl_setup.py
 ```
+
+## (Optional) Edit web UI server address (only needed if you don't have a local browser)
+1) In a new terminal, enter the following command to start the BridgeCTL command-line:
+```
+bridgectl
+```
+
+2) From the BridgeCTL main menu, select "Edit App Settings" and then "Edit web UI server address"
+Replace "localhost" with the machine hostname and press save. This will allow you to access the BridgeCTL web UI from another machine.
+
+## Start UI
 
 If installation is successful you should see menu bellow, you can head to the [Usage](Usage) section for more detail:
 ```
@@ -84,8 +95,6 @@ ___________     ___.   .__
 Bridge CTL - A utility to build, run and monitor Tableau Bridge Agents in Containers
 BridgeCTL version 2.3.19 is up-to-date
 
-App settings not found. Creating new ...
-created new config at /home/ubuntu/bridgectl/config/bridge_settings.yml
 ? Main Menu (Use arrow keys)
  » Start UI
    Stop UI

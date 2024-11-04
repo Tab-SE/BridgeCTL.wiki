@@ -67,7 +67,7 @@ sudo dnf -y install python3.11
 BridgeCTL is easy to install. Just download and run the bridgectl_setup.py script using the following two commands:
 
 ```bash
-curl -OL https://github.com/tableau/bridgectl/releases/download/setup/bridgectl_setup.py
+curl -OL https://github.com/tab-se/bridgectl/releases/download/setup/bridgectl_setup.py
 python3.11 bridgectl_setup.py
 ```
 

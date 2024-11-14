@@ -4,16 +4,16 @@
 
 
 ## Installation on Windows
-**Note** this instructions are untested, but should work. I will test it and update soon as I get access to Windows machine capable to run Docker, WSL2 or Hyper-V.
+> **Note** this instructions are untested, but should work. I will test it and update soon as I get access to Windows machine capable to run Docker, WSL2 or Hyper-V.
 
 
-## Prerequisites 
+## Prerequisites
 - Python >= 3.10
 - Docker (tested on Docker Desktop)
 
 ## Install Docker
 Follow official Docker Desktop documentation for installation on [Windows](https://docs.docker.com/desktop/setup/install/windows-install).
-**Note** Installation of docker on windows requires either Hyper-V or WSL.
+> **Note** Installation of docker on windows requires either Hyper-V or WSL2.
 
 ## Install latest Python3 (>= Python3.10)
 Follow official Python documentation, download from [Python download](https://www.python.org/downloads/windows/).
@@ -29,12 +29,12 @@ python3 bridgectl_setup.py
 If installation is successful you should see menu bellow, you can head to the [Usage](Usage) section for more detail:
 ```
 starting BridgeCTL
-___________     ___.   .__                                
-\__    ___/____ \_ |__ |  |   ____ _____   __ __ 
-  |    |  \__  \ | __ \|  | _/ __ \\__  \ |  |  \ 
+___________     ___.   .__
+\__    ___/____ \_ |__ |  |   ____ _____   __ __
+  |    |  \__  \ | __ \|  | _/ __ \\__  \ |  |  \
   |    |   / __ \| \_\ \  |_\  ___/ / __ \|  |  /
-  |____|  (____  /___  /____/\___  >____  /____/ 
-               \/    \/          \/     \/ 
+  |____|  (____  /___  /____/\___  >____  /____/
+               \/    \/          \/     \/
 
 Bridge CTL - A utility to build, run and monitor Tableau Bridge Agents in Containers
 BridgeCTL version 2.3.19 is up-to-date

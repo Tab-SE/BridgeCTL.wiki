@@ -42,12 +42,12 @@ python3 bridgectl_setup.py
 If installation is successful you should see menu bellow, you can head to the [Usage](Usage) section for more detail:
 ```
 starting BridgeCTL
-___________     ___.   .__                                
-\__    ___/____ \_ |__ |  |   ____ _____   __ __ 
-  |    |  \__  \ | __ \|  | _/ __ \\__  \ |  |  \ 
+___________     ___.   .__
+\__    ___/____ \_ |__ |  |   ____ _____   __ __
+  |    |  \__  \ | __ \|  | _/ __ \\__  \ |  |  \
   |    |   / __ \| \_\ \  |_\  ___/ / __ \|  |  /
-  |____|  (____  /___  /____/\___  >____  /____/ 
-               \/    \/          \/     \/ 
+  |____|  (____  /___  /____/\___  >____  /____/
+               \/    \/          \/     \/
 
 Bridge CTL - A utility to build, run and monitor Tableau Bridge Agents in Containers
 BridgeCTL version 2.3.19 is up-to-date

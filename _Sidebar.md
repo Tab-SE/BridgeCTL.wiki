@@ -5,7 +5,7 @@
    - [Installation on AnazonLinux2023](Installation_AmazonLinux)
    - [Installation on Ubuntu](Installation_Ubuntu)
    - [Installation on Windows](Installation_Windows)
-   - [Installation on MacOS](Installation_Macos)
+   - [Installation on macOS](Installation_macOS)
 3. [Usage](Usage)
 4. [Features](Features)
    - [Analyze Bridge Logs](Analyze-Bridge-Logs)

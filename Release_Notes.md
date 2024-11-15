@@ -10,6 +10,8 @@
 - Support for the new Minerva run-bridge.sh in version 2024.3
 - Improved support for Azure Container Registry in addition to AWS Container Registry
 - Improved Monitoring. When BridgeCTL UI starts, kick off background monitoring if it had been turned on previously.
+- For each build image, write build log to disk in the `bridgectl/log` folder
+
 
 ### Version 2.3.43 (Nov 10, 2024)
 - Improvements to build bridge page and run bridge page - use modal dialog.

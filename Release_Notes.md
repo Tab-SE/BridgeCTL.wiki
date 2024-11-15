@@ -3,10 +3,17 @@
 # Release notes
 
 ### Version 2.3.53 (Nov 15, 2024)
-- add link to install docker
+- Add link to install docker.
+- Improved Support for Multiple sites, and switching between Tableau Cloud Sites.
 - Tableau Bridge RPM selection
 - Add a --profile parameter to Container Registry options which will be used in any AWS Commands
 - Support for the new Minerva run-bridge.sh in version 2024.3
+- Improved support for Azure Container Registry in addition to AWS Container Registry
+- Improved Monitoring. When BridgeCTL UI starts, kick off background monitoring if it had been turned on previously.
+
+### Version 2.3.43 (Nov 10, 2024)
+- Improvements to build bridge page and run bridge page - use modal dialog.
+- Prep code for open source (still waiting final approval)
 
 
 ### Version 2.3.29 (Oct 25, 2024)

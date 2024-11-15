@@ -2,6 +2,12 @@
 [![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
 # Release notes
 
+### Version 2.3.53 (Nov 15, 2024)
+- add link to install docker
+- Tableau Bridge RPM selection
+- Add a --profile parameter to Container Registry options which will be used in any AWS Commands
+- Support for the new Minerva run-bridge.sh in version 2024.3
+
 
 ### Version 2.3.29 (Oct 25, 2024)
 - Build bridge base image with only drivers, but no bridge_rpm

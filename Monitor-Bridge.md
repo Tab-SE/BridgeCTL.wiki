@@ -2,4 +2,4 @@ BridgeCTL provides a monitoring feature to send a Slack or Pager Duty notificati
 
 ![image](https://raw.githubusercontent.com/wiki/Tab-SE/BridgeCTL/assets/monitor1.png)
 
-![image](https://raw.githubusercontent.com/wiki/Tab-SE/BridgeCTL/assets/monitor2.png)
+![image](https://raw.githubusercontent.com/wiki/Tab-SE/BridgeCTL/assets/monitor3.png)

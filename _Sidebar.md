@@ -15,5 +15,5 @@
    - [Example Scripts](Example-Scripts)
 5. [Release Notes](Release_Notes)
    - [Feature Roadmap](Feature-Roadmap)
-6. [FAQ](FAQ)
-7. [Known Issues](Known_Issues)
+# 6. [FAQ](FAQ)
+# 7. [Known Issues](Known_Issues)

@@ -11,7 +11,7 @@
    - [Analyze Bridge Logs](Analyze-Bridge-Logs)
    - [Driver Caddy](Drivers)
    - [Monitor Bridge](Monitor-Bridge)
-   - [Configure Login](Configure-Login)
+   - [User Interface Login](Configure-Login)
    - [Example Scripts](Example-Scripts)
 5. [Release Notes](Release_Notes)
    - [Feature Roadmap](Feature-Roadmap)

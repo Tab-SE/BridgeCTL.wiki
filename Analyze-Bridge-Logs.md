@@ -7,9 +7,7 @@ Capabilities
 - Ability to search logs and find terms like "failed to refresh datasource" as listed in this [troubleshooting(https://confluence.internal.salesforce.com/display/cesupport/Searching+Tableau+Bridge+Logs) guide
 - Filter logs by job id, bridge client name, data source search field, or other keywords.
 
-![image](https://raw.githubusercontent.com/wiki/Tab-SE/BridgeCTL/assets/logs3.png)
-asset
-![Alt text](assets/logs3.png)
+![BridgeCTL Log Viewer](assets/logs3.png)
 
 Future Features:
 - Ability to configure bridge agents to upload bridge logs to a custom instance of Splunk

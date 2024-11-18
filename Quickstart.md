@@ -10,4 +10,7 @@ python bridgectl_setup.py
 4) Add Personal Authentication tokens.
 5) Run your bridge container.
 
+
+
+# Quick Start Example
 ![Quickstart Video](assets/bridgectl_quickstart2.gif)

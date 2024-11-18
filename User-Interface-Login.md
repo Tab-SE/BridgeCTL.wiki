@@ -1,6 +1,5 @@
 BridgeCTL now supports adding a login password to secure the User Interface. When this password is set, any user attempting to open the user interface will be presented with a login prompt:
 
-![image](https://raw.githubusercontent.com/wiki/Tab-SE/BridgeCTL/assets/login1.png)
 
 The password can be removed or changed on the Settings page.
 

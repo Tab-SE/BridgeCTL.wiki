@@ -11,6 +11,6 @@ python bridgectl_setup.py
 5) Run your bridge container.
 
 
-
+<br><br><br>
 ## Quickstart Demo
 ![Quickstart Video](assets/bridgectl_quickstart2.gif)

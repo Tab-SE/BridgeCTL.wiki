@@ -16,7 +16,7 @@ BridgeCTL can be installed on Linux, Windows or Mac.
 Supportability 
 
 ### Supportability & Help
-BridgeCTL is [Community-Supported](../../../main/README.md#supportability--help)
+BridgeCTL is [Community-Supported](.../../blob/main/README.md#supportability--help)
 
 ### Ready to start with BridgeCTL?
 Head to [Installation](Installation) and [Features](Features).

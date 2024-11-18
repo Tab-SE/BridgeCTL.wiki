@@ -12,5 +12,5 @@ python bridgectl_setup.py
 
 
 
-# Quick Start Example
+## Quickstart Demo
 ![Quickstart Video](assets/bridgectl_quickstart2.gif)

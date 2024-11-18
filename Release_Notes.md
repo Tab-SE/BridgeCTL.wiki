@@ -3,9 +3,9 @@
 # Release notes
 
 ### Version 2.3.53 (Nov 15, 2024)
-- Add link to install docker.
-- Improved Support for Multiple sites, and switching between Tableau Cloud Sites.
+- Improved Support for Multiple sites: Ability to easily switch between multiple Tableau Cloud Sites.
 - Tableau Bridge RPM selection
+- Display link to help docs for installing Docker if Docker is not installed
 - Add a --profile parameter to Container Registry options which will be used in any AWS Commands
 - Support for the new Minerva run-bridge.sh in version 2024.3
 - Improved support for Azure Container Registry in addition to AWS Container Registry

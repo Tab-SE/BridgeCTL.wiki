@@ -1,4 +1,4 @@
-BridgeCTL can help you get a bridge agent up and running in about 10 minutes.
+BridgeCTL can help you get a Tableau Cloud bridge agent up and running in about 10 minutes.
 
 1) Ensure you have Docker installed and Python 3.10 or greater.
 2) Install BridgeCTL.

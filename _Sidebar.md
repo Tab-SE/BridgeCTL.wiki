@@ -1,5 +1,6 @@
 ## Table of Contents
 1. [Introduction](Home)
+   - [Quickstart](Quickstart)
 2. [Installation](Installation)
    - [Installation on RHEL9 Linux](Installation_RHEL)
    - [Installation on AnazonLinux2023](Installation_AmazonLinux)

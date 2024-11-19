@@ -5,6 +5,7 @@
 ### Upcoming Version 2.3._ (Nov __, 2024)
 - Fix driver download url in Example Scripts page
 - On build image page, fix permissions on TableauClientConfiguration.txt when container user is non-root user.
+- Fix links to README.md and LICENSE on the home page.
 
 ### Version 2.3.53 (Nov 15, 2024)
 - Improved Support for Multiple sites: Ability to easily switch between multiple Tableau Cloud Sites.

@@ -2,7 +2,13 @@
 [![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
 # Release notes
 
-### Upcoming Version 2.3.56 (Nov 19, 2024)
+### Version 2.3.58 (Nov 27, 2024)
+- Add bridge version 20243.24.1112.0850
+- improved security around handling of TOKEN_VALUE when staring bridge containers.
+- TableauClientConfiguration.txt fixes.
+- Minor fixes in User Interface settings.
+
+### Version 2.3.56 (Nov 19, 2024)
 - Fix driver download url in Example Scripts page
 - On build image page, fix permissions on TableauClientConfiguration.txt when container user is non-root user.
 - Fix links to README.md and LICENSE on the home page.

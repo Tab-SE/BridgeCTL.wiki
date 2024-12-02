@@ -14,6 +14,7 @@
    - [Monitor Bridge](Monitor-Bridge)
    - [User Interface Login](User-Interface-Login)
    - [Example Scripts](Example-Scripts)
+4. [Architecture](Architecture)
 4. [Release Notes](Release_Notes)
    - [Feature Roadmap](Feature-Roadmap)
 <!-- 6. [FAQ](FAQ)

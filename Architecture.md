@@ -42,18 +42,14 @@ BridgeCTL operates through a CLI that runs locally on the customer's machine, in
 - Tableau Cloud API: Communicates with Tableau Cloud to retrieve settings, jobs, and agent statuses.
 - Public Artifacts: Downloads necessary components from public repositories.
 
-### Deployment Targets
-Supports multiple deployment to multiple operating systems:
-- Windows, Linux, Mac
 
 ## Security Considerations
 - Local Storage of Secrets: All sensitive data is stored locally. Customers are responsible for securing their local environment.
 - No External Transmission of Sensitive Data: Only the Bridge agent communicates with Tableau Cloud for registration and operation.
-- Encryption: It is recommended to encrypt local configuration files containing sensitive information.
+- Encryption: Encrypt is recommended to secure sensitive information.
 
 ## Driver Caddy
 BridgeCTL utilizes Driver Caddy, a framework for declaratively defining database driver installation scripts for containers. By specifying driver installation processes in YAML files, Driver Caddy allows for:
-
 - Customization: Users can create and modify driver installation scripts according to their needs.
 - Reusability: Shared scripts reduce duplication and simplify maintenance across different operating systems and drivers.
 - Ease of Use: Simplifies the process of installing and testing database drivers in containerized environments.

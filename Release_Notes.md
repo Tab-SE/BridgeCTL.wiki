@@ -1,6 +1,8 @@
-[![Community Supported](https://img.shields.io/badge/Support%20Level-Community%20Supported-457387.svg)](https://www.tableau.com/support-levels-it-and-developer-tools)
-[![GitHub](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://raw.githubusercontent.com/Tableau/TabPy/master/LICENSE)
 # Release notes
+
+### Version 2.3.__ (Dec __, 2024)
+- Add support for Azure Container Registry (in beta) in addition to AWS Container Registry.
+
 
 ### Version 2.3.58 (Nov 27, 2024)
 - Add bridge version 20243.24.1112.0850

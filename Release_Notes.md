@@ -2,6 +2,7 @@
 
 ### Version 2.3.__ (Dec __, 2024)
 - Add support for Azure Container Registry (in beta) in addition to AWS Container Registry.
+- Update multiple bridge agents running in Docker at once from the Manage Bridge page.
 
 
 ### Version 2.3.58 (Nov 27, 2024)

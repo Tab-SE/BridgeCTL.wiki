@@ -1,9 +1,10 @@
 # Release notes
 
-### Version 2.3.__ (Dec __, 2024)
+### Version 2.3.65 (Dec 5, 2024)
 - Add support for Azure Container Registry (in beta) in addition to AWS Container Registry.
 - Update multiple bridge agents running in Docker at once from the Manage Bridge page.
-
+- Improvements to help text around adding Tokens in the Add PAT Token dialog.
+- Improvements to Command-line menu: Edit UI Server Address 
 
 ### Version 2.3.58 (Nov 27, 2024)
 - Add bridge version 20243.24.1112.0850

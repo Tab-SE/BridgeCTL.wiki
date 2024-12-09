@@ -1,5 +1,8 @@
 # Release notes
 
+### Version 2.3.68 (Dec 9, 2024)
+- Add System Test to the Settings page. This will verify that your system can build and run amd64 images which is required by Tableau Bridge. 
+
 ### Version 2.3.65 (Dec 5, 2024)
 - Add support for Azure Container Registry (in beta) in addition to AWS Container Registry.
 - Update multiple bridge agents running in Docker at once from the Manage Bridge page.

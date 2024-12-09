@@ -1,6 +1,7 @@
 # Release notes
 
 ### Version 2.3.68 (Dec 9, 2024)
+- Ability to select Locale (Language) when Building Bridge Image. This is required by some database drivers (for example mysql).
 - Add System Test to the Settings page. This will verify that your system can build and run amd64 images which is required by Tableau Bridge. 
 
 ### Version 2.3.65 (Dec 5, 2024)

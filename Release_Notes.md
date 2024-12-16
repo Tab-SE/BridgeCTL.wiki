@@ -1,8 +1,10 @@
 # Release notes
 
-### Version 2.3.__ (Dec __, 2024)
-- Bulk import PAT Tokens from the Settings page. 
-# You can use the [Tableau Bridge Config Helper](https://chromewebstore.google.com/detail/tableau-bridge-config-hel/pnghcjanlljbmedmaiapiipbmagpmlam?authuser=0&hl=en) chrome extension  to generate this yaml file for
+### Version 2.3.76 (Dec __, 2024)
+- *New* Scale up feature on Manage Bridge page to easily scale up and down the number of bridge containers in Docker.
+- *New* Update Container on Manage Bridge page to easily update all bridge agents in Docker.
+- Bulk import PAT Tokens from the Settings page.
+- minor updates to mysql driver install.
 
 ### Version 2.3.70 (Dec 12, 2024)
 - Ability to select Locale (Language) when Building Bridge Image. This is required by some database drivers (for example mysql).

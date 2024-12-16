@@ -1,8 +1,8 @@
 # Release notes
 
 ### Version 2.3.76 (Dec __, 2024)
-- *New* Scale up feature on Manage Bridge page to easily scale up and down the number of bridge containers in Docker.
-- *New* Update Container on Manage Bridge page to easily update all bridge agents in Docker.
+- *New*: Scale up feature on Manage Bridge page to easily scale up and down the number of bridge containers in Docker.
+- *New*: Update Container on Manage Bridge page to easily update all bridge agents in Docker.
 - Bulk import PAT Tokens from the Settings page.
 - minor updates to mysql driver install.
 

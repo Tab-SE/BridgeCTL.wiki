@@ -1,5 +1,9 @@
 # Release notes
 
+### Version 2.3.__ (Dec __, 2024)
+- Automated testing as part of the BridgeCTL build and deployment pipeline which will ensure reliability as BridgeCTL becomes more popular.
+- Minor improvements to Health Monitoring
+
 ### Version 2.3.76 (Dec 16, 2024)
 - *New*: Scale up feature on Manage Bridge page to easily scale up and down the number of bridge containers in Docker.
 - *New*: Update Container on Manage Bridge page to easily update all bridge agents in Docker.

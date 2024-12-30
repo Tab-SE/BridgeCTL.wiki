@@ -1,10 +1,11 @@
 # Release notes
 
-### Version 2.3.__ (Dec __, 2024)
+### Version 2.3.88 (Dec 30, 2024)
 - Automated testing as part of the BridgeCTL build and deployment pipeline which will ensure reliability as BridgeCTL becomes more popular. 
 - Improvements to bridgectl command-line parameters for command-line automation scenarios, for example `bridgectl --build` and `bridgectl --run`
 - Minor improvements to Health Monitoring
 - Improvements to Publish Image page for pulling and pushing images to AWS Elastic Container Registry
+- On Build Image and Publish Image pages, show image details of selected image.
 
 ### Version 2.3.76 (Dec 16, 2024)
 - *New*: Scale up feature on Manage Bridge page to easily scale up and down the number of bridge containers in Docker.

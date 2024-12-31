@@ -1,5 +1,6 @@
 # Release notes
 
+
 ### Version 2.3.88 (Dec 30, 2024)
 - Automated testing as part of the BridgeCTL build and deployment pipeline which will ensure reliability as BridgeCTL becomes more popular. 
 - Improvements to bridgectl command-line parameters for command-line automation scenarios, for example `bridgectl --build` and `bridgectl --run`
@@ -257,3 +258,6 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
+
+### Version 2.3.__ (Jan __, 2025)
+- Improvements to Slack notifications. Ability to send slack notifications to channels.

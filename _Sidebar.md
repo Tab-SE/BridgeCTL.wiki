@@ -14,6 +14,7 @@
    - [Monitor Bridge](Monitor-Bridge)
    - [User Interface Login](User-Interface-Login)
    - [Example Scripts](Example-Scripts)
+   - [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)
 4. [Architecture](Architecture)
 5. [Release Notes](Release_Notes)
    - [Feature Roadmap](Feature-Roadmap)

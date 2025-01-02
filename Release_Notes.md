@@ -262,5 +262,5 @@ executed in start-bridgeclient.sh:
 ### Version 2.3.__ (Jan __, 2025)
 - Improvements to Slack notifications. Ability to send slack notifications to channels.
 - Improvements to Jobs Page. Separate columns for Bridge Agent name and Data Source Name for easier sorting and filtering.
-
+- Improvements to command-line automation [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)
 

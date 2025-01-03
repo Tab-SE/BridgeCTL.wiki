@@ -9,6 +9,7 @@
    - [Installation on macOS](Installation_macOS)
 <!-- 3. [Usage](Usage) -->
 3. [Features](Features)
+   - [Manage Bridge](Manage-Bridge)
    - [Analyze Bridge Logs](Analyze-Bridge-Logs)
    - [Driver Caddy](Drivers)
    - [Monitor Bridge](Monitor-Bridge)

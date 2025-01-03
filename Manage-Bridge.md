@@ -23,4 +23,13 @@ This feature is useful when decommissioning a bridge agent or replacing it with 
 The Manage Bridge page also provides access to the Bridge Client Configuration. Here, you can:
 - Modify client-specific settings related to the bridge agent. After saving settings the bridge container will be restarted.
 
+## Update Image
+Update multiple bridge agents in Docker. The old containers will be removed and a new container will be started using the new image but with the same Pool and PAT Token settings. Bridge containers targeting a different pool will not be updated. Note that bridge logs inside the container will not be retained. Also note that sometimes PAT tokens become invalid but it does not become obvious until a container is restarted. If this happens simply create a new replacement PAT token from the Tableau UI.
+
+## Scale Up
+Select a target number of bridge containers to scale up or down the number of local bridge containers in docker.
+
+
+## Screenshot
+
 ![image](https://github.com/user-attachments/assets/5e825578-3ef6-4f78-b160-beb020b46a8b)

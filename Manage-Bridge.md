@@ -23,3 +23,4 @@ This feature is useful when decommissioning a bridge agent or replacing it with 
 The Manage Bridge page also provides access to the Bridge Client Configuration. Here, you can:
 - Modify client-specific settings related to the bridge agent. After saving settings the bridge container will be restarted.
 
+![image](https://github.com/user-attachments/assets/5e825578-3ef6-4f78-b160-beb020b46a8b)

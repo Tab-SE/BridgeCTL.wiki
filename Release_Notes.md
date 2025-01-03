@@ -1,5 +1,11 @@
 # Release notes
 
+### Version 2.4.4 (Jan 3, 2025)
+- Fix Release_Notes link on Settings - App Updates page.
+- Improvements to Slack notifications. Ability to send slack notifications to channels, in addition to a single user.
+- Improvements to Jobs Page. Separate columns for Bridge Agent name and Data Source Name for easier sorting and filtering.
+- Improvements to command-line automation [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)
+
 
 ### Version 2.3.88 (Dec 30, 2024)
 - Automated testing as part of the BridgeCTL build and deployment pipeline which will ensure reliability as BridgeCTL becomes more popular. 
@@ -257,10 +263,4 @@ executed in start-bridgeclient.sh:
 - Improvementts to devbuilds downloads
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
-
-
-### Version 2.4.__ (Jan __, 2025)
-- Improvements to Slack notifications. Ability to send slack notifications to channels, in addition to a single user.
-- Improvements to Jobs Page. Separate columns for Bridge Agent name and Data Source Name for easier sorting and filtering.
-- Improvements to command-line automation [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)
 

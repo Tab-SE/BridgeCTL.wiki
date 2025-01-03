@@ -1,12 +1,25 @@
-Manage bridge page shows the local docker bridge containers and provides commands to view metadata about these bridge containers and perform common administrative tasks.
+The Manage Bridge page is a centralized interface to manage local Docker bridge containers. It offers an overview of running bridge containers and tools to view metadata, perform administrative tasks, and manage bridge configurations.
 
 ## Bridge Container Details
-Press the details button to show metadata about the running container including the name of the image used, the drivers installed, resource utilization, and how long the container has been running. 
+This feature helps you monitor the container's configuration and health at a glance. The Details button provides a detailed view of the running container's metadata, including:
+- Image Name: The Docker image being used by the container.
+- Installed Drivers: A list of drivers installed within the container.
+- Resource Utilization: Information on CPU, memory, and storage usage.
+- Uptime: The duration for which the container has been actively running.
 
 ## Bridge logs
-Press the Logs button to view the stdout docker logs for the container which provides a summary of refresh jobs recently run in the bridge agent container.
+The Logs button displays the Docker logs (stdout) for the selected container. These logs offer insights into:
+- A summary of Bridge refresh jobs recently executed by the bridge agent.
+- Any error messages or warnings related to the jobs.
+- Bridge connectivity errors
 
 ## Remove container
-This will stop and remove the local bridge docker container then call the tableau cloud api to unregister the bridge agent.
+The Remove Container action performs the following steps:
+- Stops and removes the local Docker bridge container.
+- Unregisters the Bridge Agent by communicating with the Tableau Cloud API.
+This feature is useful when decommissioning a bridge agent or replacing it with a new container instance.
 
 ## Bridge Client Configuration
+The Manage Bridge page also provides access to the Bridge Client Configuration. Here, you can:
+- Modify client-specific settings related to the bridge agent. After saving settings the bridge container will be restarted.
+

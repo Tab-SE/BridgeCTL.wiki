@@ -17,3 +17,5 @@ The Jobs page allows you to:
 - Monitor resource usage during peak times
 - Track successful vs failed refresh rates
 
+<img width="1315" alt="image" src="https://github.com/user-attachments/assets/49931326-2964-46e5-a62d-ea6cc235bebc" />
+

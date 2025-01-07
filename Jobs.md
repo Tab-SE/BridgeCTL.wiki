@@ -1,6 +1,6 @@
 # Jobs
 
-The Jobs page provides an overview of recent Tableau Bridge Extract Refresh Jobs. Users can filter and sort results to monitor their extract refresh tasks. By enabling the "include details" checkbox, users can fetch additional details about the most recent 10 jobs. Results are filtered by Task Type (Bridge Refresh or Extract Refresh/Creation), and users can summarize results for deeper insights.
+The Jobs page provides an overview of recent Tableau Bridge Extract Refresh Jobs. Users can filter and sort results to monitor their extract refresh tasks. Ysers can summarize results for deeper insights.
 
 ## Overview
 
@@ -19,3 +19,5 @@ The Jobs page allows you to:
 
 <img width="1315" alt="image" src="https://github.com/user-attachments/assets/49931326-2964-46e5-a62d-ea6cc235bebc" />
 
+### Additional Details
+Results are filtered by Task Type (Bridge Refresh or Extract Refresh/Creation)

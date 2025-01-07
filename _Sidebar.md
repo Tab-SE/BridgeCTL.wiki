@@ -10,10 +10,11 @@
 <!-- 3. [Usage](Usage) -->
 3. [Features](Features)
    - [Manage Bridge](Manage-Bridge)
+   - [Publish to Image Registry](Publish-to-Image-Registry)
    - [Analyze Bridge Logs](Analyze-Bridge-Logs)
    - [Driver Caddy](Drivers)
-   - [Monitor Bridge](Monitor-Bridge)
    - [Jobs](Jobs)
+   - [Health Monitor](Monitor-Bridge)
    - [User Interface Login](User-Interface-Login)
    - [Example Scripts](Example-Scripts)
    - [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)

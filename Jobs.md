@@ -18,5 +18,7 @@ The Jobs page allows you to:
 - Track successful vs failed refresh rates
 
 <img width="1315" alt="image" src="https://github.com/user-attachments/assets/0bafc139-b931-478f-b321-e1f789722d1c" />
+
 ### Additional Details
+
 Results are filtered by Task Type (Bridge Refresh or Extract Refresh/Creation)

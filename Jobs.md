@@ -1,4 +1,4 @@
-# Jobs
+# Bridge Jobs
 
 The Jobs page provides an overview of recent Tableau Bridge Extract Refresh Jobs. Users can filter and sort results to monitor their extract refresh tasks. Ysers can summarize results for deeper insights.
 

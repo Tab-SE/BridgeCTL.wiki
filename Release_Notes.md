@@ -266,5 +266,7 @@ executed in start-bridgeclient.sh:
 
 ### Version 2.4.__ (Jan __, 2025)
 - Ability to filter by column on the Bridge jobs page.
+- Update stylesheet to look more Tableau-ish. (gray, orange, font-family, etc)
+- Improvements to Jobs Page. Ability to summarize logs including most frequent errors and problematic brige agents.
 
 

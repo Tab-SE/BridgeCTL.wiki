@@ -1,21 +1,42 @@
-# Features
+### Primary Features
 
-## Build Tableau Bridge docker container images
-  - Download and install the bridge rpm and selected database drivers in the image.
-  - Follow best practices for building containers.
+1. **Build Tableau Bridge Docker Container Images**  
+   Easily create Docker images with Tableau Bridge RPM and database drivers, following best practices for secure and efficient container builds.
 
-## Run bridge containers in Docker
+2. **Run Bridge Containers in Docker**  
+   Spin up and manage Bridge agent containers locally with configurable settings for environment variables, volumes, and logs.
 
-## Analyze bridge logs
-  - Log viewer with ability to filter and sort logs
-  - Analyze logs from local docker containers, local disk or from kubernetes containers (pods)
+3. **Run Bridge Containers in Kubernetes**  
+   Deploy and scale Bridge agents in Kubernetes clusters using your existing kubeconfig file with simple, scalable commands.
 
-## Run bridge containers in Kubernetes
-  - After importing your kubeconfig file, you can spin up bridge agent containers in a Kubernetes cluster
+4. **Manage Bridge Containers**  
+   Inspect configurations, monitor resource usage, and manage container lifecycles in both Docker and Kubernetes environments.
 
-## Manage bridge containers in Docker or Kubernetes
-  - View configuration settings of bridge containers or delete bridge containers
-  - View current bridge agent activity (standard output logs)
-  - Show snapshot metrics about resource utilization
+5. **Analyze Bridge Logs**  
+   Filter, sort, and search logs from Docker containers, local disk, or Kubernetes pods with severity filtering and keyword search.
 
+---
 
+### Additional Features
+
+- **Monitor Bridge Agents**  
+   Send Slack notifications or PagerDuty alerts when any Bridge agent becomes disconnected to stay informed in real-time.
+
+- **Display Jobs Report**  
+   Generate detailed reports of the jobs processed by your Bridge agents, helping you track performance and identify issues.
+
+- **Display Bridge Agent Status**  
+   View the health and status of active Bridge agents to ensure proper operation across your environment.
+
+- **Scale Up Bridge Containers**  
+   Quickly scale up or down the number of Bridge containers running in Docker through an easy-to-use dialog on the Manage Bridge page.
+
+- **Edit Bridge Client Configuration**  
+   Modify client configuration files directly to customize settings for your Bridge agents.
+
+- **Show Example Scripts**  
+   Access example scripts that demonstrate how to build a Bridge Dockerfile from scratch for advanced customization.
+
+---
+
+For detailed usage instructions, visit the [[bridgectl documentation](https://github.com/tab-se/bridgectl#readme)](https://github.com/tab-se/bridgectl#readme).

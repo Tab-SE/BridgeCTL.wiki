@@ -11,7 +11,7 @@
 3. [Features](Features)
    - [Manage Bridge](Manage-Bridge)
    - [Publish to Image Registry](Publish-to-Image-Registry)
-   - [Log Viewer](Log-Viewer)
+   - [Bridge Log Viewer](Bridge-Log-Viewer)
    - [Driver Caddy](Drivers)
    - [Jobs](Jobs)
    - [Health Monitor](Monitor-Bridge)

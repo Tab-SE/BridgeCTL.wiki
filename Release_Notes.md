@@ -1,9 +1,13 @@
 # Release notes
 
+### Version 2.4.13 (Jan 8, 2025)
+- Ability to filter by column on the Bridge jobs page.
+- Update stylesheet to look more Tableau-ish. (gray, orange, font-family, etc)
+- Improvements to Jobs Page. Ability to summarize logs including most frequent errors and problematic brige agents.
+
 ### Version 2.4.4 (Jan 3, 2025)
 - Fix Release_Notes link on Settings - App Updates page.
 - Improvements to Slack notifications. Ability to send slack notifications to channels, in addition to a single user.
-- Improvements to Jobs Page. Separate columns for Bridge Agent name and Data Source Name for easier sorting and filtering.
 - Improvements to command-line automation [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)
 
 
@@ -264,9 +268,5 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
-### Version 2.4.__ (Jan __, 2025)
-- Ability to filter by column on the Bridge jobs page.
-- Update stylesheet to look more Tableau-ish. (gray, orange, font-family, etc)
-- Improvements to Jobs Page. Ability to summarize logs including most frequent errors and problematic brige agents.
 
 

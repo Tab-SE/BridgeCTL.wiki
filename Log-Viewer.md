@@ -1,17 +1,26 @@
-The Log Viewer provides a real-time view of Tableau Bridge logs directly in the web interface. This feature helps administrators monitor Bridge activity, troubleshoot issues, and track extract refresh operations.
+The Bridge Log Viewer provides an easy way to explore and troubleshoot Tableau Bridge logs by aggregating them in a single, searchable, filterable interface. This interface supports viewing logs from:
 
-## Overview
+- Docker containers
+- Local disk (such as Bridge installations on Windows)
+- Kubernetes pods
+With this feature, you can quickly filter logs by severity, search for specific text, and sort log rows to find relevant information faster.
 
-The Log Viewer offers:
-- Search functionality
+## Getting Started
+#### Accessing the Log Viewer
+From the BridgeCTL web UI, navigate to the Log Viewer page.
+Select the log source type:
+docker – if you want to browse logs from local Docker containers
+disk – if you are viewing logs stored on a Windows machine (or a local filesystem)
+k8s – if you are retrieving logs from a Kubernetes deployment (this feature must be enabled from Settings).
 
-## Features
+#### Choosing a Container (or File Location)
+If you chose docker or k8s, select the container or pod name from the dropdown.
+If you chose disk, specify the local path where your Bridge logs are stored.
 
+#### Selecting a Log to View
+Once you have chosen the container or disk location:
 
+- Choose the specific log file from the dropdown.
+- Select various filter criteria.
 
-### Log Management
-- Download log files
-- Clear view
-- Copy log entries
-- Export filtered results
-
+![image](https://github.com/user-attachments/assets/589c0740-090e-41c4-9a43-39573d7755b3)

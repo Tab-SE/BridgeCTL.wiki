@@ -5,6 +5,12 @@ The Bridge Log Viewer provides an easy way to explore and troubleshoot Tableau B
 - Kubernetes pods
 With this feature, you can quickly filter logs by severity, search for specific text, and sort log rows to find relevant information faster.
 
+## Capabilities
+
+- Filter logs by severity, log file type, log event type, or any arbitrary text like "failed to refresh datasource".
+- Ability for BridgeCtl to zip up bridge logs and download a single zip file.
+- Search logs in-place in Docker or Kubernetes.
+
 ## Getting Started
 #### Accessing the Log Viewer
 From the BridgeCTL web UI, navigate to the Log Viewer page.

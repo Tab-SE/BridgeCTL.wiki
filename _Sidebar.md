@@ -12,6 +12,7 @@
    - [Manage Bridge](Manage-Bridge)
    - [Publish to Image Registry](Publish-to-Image-Registry)
    - [Analyze Bridge Logs](Analyze-Bridge-Logs)
+   - [Log Viewer](Log-Viewer)
    - [Driver Caddy](Drivers)
    - [Jobs](Jobs)
    - [Health Monitor](Monitor-Bridge)

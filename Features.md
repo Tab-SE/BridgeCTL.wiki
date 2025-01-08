@@ -37,6 +37,3 @@
 - **Show Example Scripts**  
    Access example scripts that demonstrate how to build a Bridge Dockerfile from scratch for advanced customization.
 
----
-
-For detailed usage instructions, visit the [[bridgectl documentation](https://github.com/tab-se/bridgectl#readme)](https://github.com/tab-se/bridgectl#readme).

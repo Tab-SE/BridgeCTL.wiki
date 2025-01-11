@@ -269,7 +269,10 @@ executed in start-bridgeclient.sh:
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
 ### Version 2.4.__ (Jan __, 2025)
-- Add version 20243.24.1211.0901
-- Improvements to Jobs Summary
+- Add latest version of Tableu Bridge RPM, version 20243.24.1211.0901
+- Update database drivers to latest for Dremio, snowflake, amazon_athena.
+- For Monitor Health, make improvements to layout and settings management.
+- For Monitor Health page, add support for sending alerts to NewRelic.
+- Improvements to Jobs Summary page
 
 

@@ -276,5 +276,8 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
+### Version 2.4._ (Jan __, 2025)
+- Update teradata database driver install script.
+- Show warning when LOCAL driver has not been downloaded.
 
 

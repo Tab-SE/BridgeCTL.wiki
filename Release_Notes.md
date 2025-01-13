@@ -1,5 +1,13 @@
 # Release notes
 
+### Version 2.4.18 (Jan 12, 2025)
+- Add latest version of Tableu Bridge RPM, version 20243.24.1211.0901
+- Update database drivers to latest for Dremio, snowflake, amazon_athena.
+- For Monitor Health, make improvements to layout and settings management.
+- For Monitor Health page, add support for sending alerts to NewRelic.
+- Page Layout improvements to the Publish Image page.
+- Improvements to Jobs Summary page
+
 ### Version 2.4.13 (Jan 8, 2025)
 - Ability to filter by column on the Bridge jobs page.
 - Update stylesheet to look more Tableau-ish. (gray, orange, font-family, etc)
@@ -268,11 +276,5 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
-### Version 2.4.__ (Jan __, 2025)
-- Add latest version of Tableu Bridge RPM, version 20243.24.1211.0901
-- Update database drivers to latest for Dremio, snowflake, amazon_athena.
-- For Monitor Health, make improvements to layout and settings management.
-- For Monitor Health page, add support for sending alerts to NewRelic.
-- Improvements to Jobs Summary page
 
 

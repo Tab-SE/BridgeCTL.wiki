@@ -1,5 +1,11 @@
 # Release notes
 
+### Version 2.4._ (Jan __, 2025)
+- Update teradata database driver install script.
+- Show warning when LOCAL driver has not been downloaded.
+- Add checkbox in the UI for docker network_mode = host (the default is network_mode=bridge, but some machines require the host networking configuration to run containers)
+- On Jobs tab, better analysis of bridge jobs logs.
+
 ### Version 2.4.18 (Jan 12, 2025)
 - Add latest version of Tableu Bridge RPM, version 20243.24.1211.0901
 - Update database drivers to latest for Dremio, snowflake, amazon_athena.
@@ -276,8 +282,4 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
-### Version 2.4._ (Jan __, 2025)
-- Update teradata database driver install script.
-- Show warning when LOCAL driver has not been downloaded.
-- Add checkbox in the UI for docker network_mode = host (the default is network_mode=bridge, but some machines require the host networking configuration to run containers)
 

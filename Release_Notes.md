@@ -1,6 +1,6 @@
 # Release notes
 
-### Version 2.4._ (Jan __, 2025)
+### Version 2.4.23 (Jan 17, 2025)
 - Update teradata database driver install script.
 - Show warning when LOCAL driver has not been downloaded.
 - Add checkbox in the UI for docker network_mode = host (the default is network_mode=bridge, but some machines require the host networking configuration to run containers)

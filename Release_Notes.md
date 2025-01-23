@@ -282,4 +282,7 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
-
+### Version 2.4.__ (Jan __, 2025)
+- Add support for some .taco connector files
+- Improvements to Jobs Summary.
+- Welcome dialog with feedback request on first load.

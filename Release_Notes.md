@@ -1,5 +1,10 @@
 # Release notes
 
+### Version 2.4.33 (Jan 29, 2025)
+- Add support for some .taco connector files for driver installs
+- Improvements to Jobs Summary. Added Analyze Jobs with AI.
+- Welcome dialog with feedback request on first load on Settings Page.
+
 ### Version 2.4.23 (Jan 17, 2025)
 - Update teradata database driver install script.
 - Show warning when LOCAL driver has not been downloaded.
@@ -282,7 +287,3 @@ executed in start-bridgeclient.sh:
 - Bugfix on publish bridge image to ECR.
 - Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
 
-### Version 2.4.__ (Jan __, 2025)
-- Add support for some .taco connector files
-- Improvements to Jobs Summary.
-- Welcome dialog with feedback request on first load.

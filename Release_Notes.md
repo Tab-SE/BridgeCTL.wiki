@@ -212,6 +212,11 @@ On the Docker - Run Bridge page there is now an option to "Show Run script". Wit
 ### Version 2.1.20 (Feb 19, 2024)
 - Add Kubernetes and AWS Elastic Container Registry (ECR) support
 
+### Version 2.1.9 (April, 2023)
+- Improvementts to devbuilds downloads
+- Bugfix on publish bridge image to ECR.
+- Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
+
 ### Version 2.0.124 (Jan 8, 2024)
 - Improve Windows support for BridgeCTL. Fix bug: duplicate PATH entries.
 - Filewatcher prototype
@@ -282,8 +287,8 @@ executed in start-bridgeclient.sh:
 - Browse to Tableau Cloud Bridge Settings
 - Edit settings in text editor
 
-### Version 2.1.next (April, 2023)
-- Improvementts to devbuilds downloads
-- Bugfix on publish bridge image to ECR.
-- Add web-only mode which will generate and show in the user's browser a Dockerfile and the other scripts needed to build a tableau bridge container image, without executing the build.
+### Version 2.4.__ (Feb __, 2025)
+- Improvements to Log viewer
+
+
 

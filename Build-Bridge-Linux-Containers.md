@@ -1,7 +1,4 @@
 
-![image](https://github.com/user-attachments/assets/4e62e056-7996-45a6-a02e-d1caaf356af2)
-
-![image](https://github.com/user-attachments/assets/a6cb1de7-57fb-415d-a6f9-f9ab7d55918f)
 
 # Building Bridge Images with BridgeCTL
 
@@ -23,4 +20,7 @@ Before building a Bridge image, ensure you have:
 - Internet access to download Bridge software and drivers
 - Sufficient permissions to build Docker images
 
+![image](https://github.com/user-attachments/assets/4e62e056-7996-45a6-a02e-d1caaf356af2)
+
+<img width="782" alt="image" src="https://github.com/user-attachments/assets/276435c8-d1f0-4ab6-a5bb-504b58933df4" />
 

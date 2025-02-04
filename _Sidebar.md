@@ -10,6 +10,7 @@
 <!-- 3. [Usage](Usage) -->
 3. [Features](Features)
    - [Manage Bridge](Manage-Bridge)
+   - [Build Bridge Images](Build-Bridge-Linux-Containers)
    - [Publish to Image Registry](Publish-to-Image-Registry)
    - [Bridge Log Viewer](Bridge-Log-Viewer)
    - [Driver Caddy](Drivers)

@@ -1,6 +1,7 @@
 
-![image](https://github.com/user-attachments/assets/166c2417-2b8f-4ab8-ac80-f1ceeca5d14b)
+![image](https://github.com/user-attachments/assets/4e62e056-7996-45a6-a02e-d1caaf356af2)
 
+![image](https://github.com/user-attachments/assets/a6cb1de7-57fb-415d-a6f9-f9ab7d55918f)
 
 # Building Bridge Images with BridgeCTL
 

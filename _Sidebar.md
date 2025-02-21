@@ -16,6 +16,7 @@
    - [Publish to Image Registry](Publish-to-Image-Registry)
    - [Example Scripts](Example-Scripts)
 4. [Monitoring Features](Monitor-Features)
+   - [Bridge Status](Bridge-Status)
    - [Health Monitor](Monitor-Bridge)
    - [Jobs](Jobs)
    - [Bridge Log Viewer](Bridge-Log-Viewer)

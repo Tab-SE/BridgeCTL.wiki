@@ -28,3 +28,7 @@ This page allows you to run Tableau Bridge containers in your local Docker envir
 - Each bridge agent requires its own unique PAT token for authentication
 - The bridge container runs in local Docker container
 - The bridge agent name and the docker container will match the name of the selected token
+
+## Screenshot
+<img width="783" alt="image" src="https://github.com/user-attachments/assets/9eca175b-feae-4d57-af27-d2bbae06e157" />
+

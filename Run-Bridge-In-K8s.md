@@ -39,4 +39,4 @@ This page guides you through running Tableau Bridge pods in your Kubernetes clus
 - Bridge agents will automatically register with the specified Tableau Cloud Site and Pool when started
 
 ## Screenshot
-![Run Bridge Pods in Kubernetes Interface](https://github.com/user-attachments/assets/kubernetes-bridge-interface.png) 
+![image](https://github.com/user-attachments/assets/623bcaa4-3eeb-468b-a604-4c76ee32c164)

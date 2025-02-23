@@ -289,6 +289,8 @@ executed in start-bridgeclient.sh:
 
 ### Version 2.4.__ (Feb __, 2025)
 - Improvements to Log viewer
+- Improvements to Settings - PAT Token Bulk Import
+- Improvements to Run Bridge in K8s, with option to select Local Image Registry
 
 
 

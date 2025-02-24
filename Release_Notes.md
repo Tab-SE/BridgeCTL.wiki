@@ -1,5 +1,11 @@
 # Release notes
 
+### Version 2.5.9 (Feb 24, 2025)
+- Improvements to Log viewer
+- Improvements to Settings - PAT Token Bulk Import
+- Improvements to Run Bridge in K8s, with option to select Local Image Registry
+- Improvements to Manage Tableau Bridge Pods in Kubernetes
+
 ### Version 2.4.33 (Jan 29, 2025)
 - Add support for some .taco connector files for driver installs
 - Improvements to Jobs Summary. Added Analyze Jobs with AI.
@@ -287,10 +293,6 @@ executed in start-bridgeclient.sh:
 - Browse to Tableau Cloud Bridge Settings
 - Edit settings in text editor
 
-### Version 2.5.__ (Feb __, 2025)
-- Improvements to Log viewer
-- Improvements to Settings - PAT Token Bulk Import
-- Improvements to Run Bridge in K8s, with option to select Local Image Registry
 
 
 

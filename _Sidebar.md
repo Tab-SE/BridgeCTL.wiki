@@ -22,6 +22,7 @@
    - [Bridge Log Viewer](Bridge-Log-Viewer)
 5. [Kubernetes](Run-Bridge-In-K8s)
    - [Run Bridge Pods in Kubernetes](Run-Bridge-In-K8s)
+   - [Manage Bridge Pods](k8s-manage-bridge)
 6. [Advanced Features](User-Interface-Login)
    - [User Interface Login](User-Interface-Login)
    - [Command-line automation](BridgeCTL-Automation-from-the-Command%E2%80%90line)

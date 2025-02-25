@@ -14,3 +14,4 @@ Use the "Remove" button to delete a Bridge pod from your Kubernetes cluster:
 - Logs are available while the pod is running and shortly after termination
 
 ## Screenshot
+<img width="1142" alt="image" src="https://github.com/user-attachments/assets/15233a1f-ca89-4e7b-aaf7-a8d553d39ec5" />

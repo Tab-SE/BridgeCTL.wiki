@@ -1,10 +1,6 @@
 # Manage Tableau Bridge Pods in Kubernetes
 
-This page allows youto manage and monitor your Tableau Bridge pods running in Kubernetes. You can view pod details, check logs, and remove pods as needed.
-
-## Pod Management Interface
-
-The management interface displays a list of all Bridge pods running in your selected Kubernetes namespace. For each pod, you can see: Pod name, status, site and pool names
+This page allows youto manage and monitor your Tableau Bridge pods running in Kubernetes. You can view pod details, check logs, and remove pods as needed. For each pod, you can see: Pod name, status, site and pool name.
 
 ## Available Actions
 Click the "Detail" button to see detailed information about a Bridge pod:
